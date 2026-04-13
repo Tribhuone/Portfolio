@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Tribhuwan Sori | MERN Stack Developer",
+  title: "Tribhuwan | Software Developer",
   description:
     "Portfolio of Tribhuwan Sori — a MERN Stack Developer specializing in React, Next.js, Node.js, and MongoDB. Building exceptional digital experiences.",
   keywords: [
