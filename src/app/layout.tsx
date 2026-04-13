@@ -38,7 +38,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} dark`} suppressHydrationWarning>
-      <body className="min-h-screen bg-background text-foreground antialiased">
+      <body 
+        className="min-h-screen bg-background text-foreground antialiased"
+        cz-shortcut-listen="true"
+      >
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
